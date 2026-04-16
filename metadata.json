@@ -1,0 +1,14 @@
+{
+  "name": "NoorBazaar (نور بازار)",
+  "description": "AI-Powered Social Commerce Super App combining Instagram-style visual content with Xiaohongshu-style community reviews and e-commerce.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "AI Personalization",
+    "Social Commerce",
+    "Real-time Chat",
+    "E-commerce Integration"
+  ]
+}
